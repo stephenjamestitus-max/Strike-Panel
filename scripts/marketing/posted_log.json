@@ -1716,5 +1716,13 @@
     "slides": 3,
     "zernioId": "6b1d9aff5e6a5af1b5e53889",
     "timestamp": "2026-12-12T19:06:15.133Z"
+  },
+  {
+    "status": "story_posted",
+    "hook": "SAME SESSION.\nDIFFERENT BODIES.\nDIFFERENT COSTS.",
+    "slide": "story-2026-12-13.png",
+    "url": "https://i.ibb.co/WNjG914g/story-2026-12-13.png",
+    "zernioId": "6b1ee631b70253327a39f87b",
+    "timestamp": "2026-12-13T18:38:50.029Z"
   }
 ]
