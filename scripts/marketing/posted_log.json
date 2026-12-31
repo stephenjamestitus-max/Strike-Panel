@@ -1866,5 +1866,20 @@
     "url": "https://i.ibb.co/NggcGzX5/story-2026-12-29.png",
     "zernioId": "6b339ec14112407f9c8f83b6",
     "timestamp": "2026-12-29T11:51:39.445Z"
+  },
+  {
+    "pillarNum": 5,
+    "pillarName": "Story (fallback)",
+    "caption": "Between rounds. His fighter is on the stool.\n\nBreathing wrong. Eyes glazed. The coach is calling combinations he practiced a hundred times in camp but the fighter stopped hearing him in round two.\n\nHe had been running on empty since Monday. The coach knew something felt off. He pushed anyway because camp was camp and there was no number to point at.\n\nA readiness score of 31 on Monday would have changed Tuesday. Tuesday would have changed fight night.\n\nInstead he found out in round two. In front of everyone.\n\n#boxingcoach #mmacoach #combatsportscoach #athletereadiness #fightcamp #strengthandconditioning #bjjcoach #muaythaicoach #combatsports #coachlife #periodization #athletemanagement #performancecoach #fightteam #coachingtools",
+    "status": "failed",
+    "error": "Invalid, revoked or expired API key or OAuth access token.",
+    "timestamp": "2026-12-31T11:46:07.639Z"
+  },
+  {
+    "status": "story_failed",
+    "reason": "zernio_post",
+    "error": "Invalid, revoked or expired API key or OAuth access token.",
+    "url": "https://i.ibb.co/M5tNfssH/story-2026-12-31.png",
+    "timestamp": "2026-12-31T11:46:18.518Z"
   }
 ]
